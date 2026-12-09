@@ -449,6 +449,28 @@
       "sourceUpdatedAt": "2026-11-02T08:00:30.000Z"
     },
     {
+      "id": "hetzner-status:1e31c092-1fdb-4059-9efa-61f53e3aa503",
+      "sourceId": "hetzner-status",
+      "class": "UNKNOWN",
+      "classProvenance": "UNKNOWN",
+      "status": "PLANNED",
+      "title": "Maintenance work on Object Storage in HEL1",
+      "startedAt": "2026-12-16T12:00:00.000Z",
+      "endedAt": "2026-12-16T17:00:00.000Z",
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "Object Storage"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "hetzner-status:1e31c092-1fdb-4059-9efa-61f53e3aa503"
+      ],
+      "sourceUpdatedAt": "2026-12-09T13:53:12.000Z"
+    },
+    {
       "id": "hetzner-status:1f95308c-1331-4442-adf5-c5932ca5e642",
       "sourceId": "hetzner-status",
       "class": "A",
@@ -845,6 +867,28 @@
       "sourceUpdatedAt": "2026-09-30T06:36:09.000Z"
     },
     {
+      "id": "hetzner-status:3f7d367c-6ccc-4e47-8f2b-a3316a667679",
+      "sourceId": "hetzner-status",
+      "class": "UNKNOWN",
+      "classProvenance": "UNKNOWN",
+      "status": "PLANNED",
+      "title": "Maintenance work on the webmail system (webmail.your-server.de)",
+      "startedAt": "2026-12-09T21:00:00.000Z",
+      "endedAt": "2026-12-09T21:30:00.000Z",
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "Managed"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "hetzner-status:3f7d367c-6ccc-4e47-8f2b-a3316a667679"
+      ],
+      "sourceUpdatedAt": "2026-12-09T08:41:55.000Z"
+    },
+    {
       "id": "hetzner-status:401659d4-21ad-4ffe-9ea3-e58e6a128518",
       "sourceId": "hetzner-status",
       "class": "A",
@@ -1041,6 +1085,28 @@
         "hetzner-status:5538b885-8fe5-42ad-98f7-7f788a8af426"
       ],
       "sourceUpdatedAt": "2026-11-23T11:19:10.000Z"
+    },
+    {
+      "id": "hetzner-status:5741c508-37e5-4a7f-9f06-290607bf0e54",
+      "sourceId": "hetzner-status",
+      "class": "UNKNOWN",
+      "classProvenance": "UNKNOWN",
+      "status": "PLANNED",
+      "title": "Hetzner Accounts routine maintenance work",
+      "startedAt": "2026-12-09T20:00:00.000Z",
+      "endedAt": "2026-12-09T20:30:00.000Z",
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "Accounts"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "hetzner-status:5741c508-37e5-4a7f-9f06-290607bf0e54"
+      ],
+      "sourceUpdatedAt": "2026-12-09T09:41:43.000Z"
     },
     {
       "id": "hetzner-status:5836f2d7-5d14-43ce-9666-68421b0c600f",
@@ -2363,6 +2429,28 @@
       "sourceUpdatedAt": "2026-11-25T18:05:49.000Z"
     },
     {
+      "id": "hetzner-status:df97b17f-3f47-44ab-8534-62f0fa4ee5b2",
+      "sourceId": "hetzner-status",
+      "class": "UNKNOWN",
+      "classProvenance": "UNKNOWN",
+      "status": "PLANNED",
+      "title": "Maintenance work on Object Storage at the NBG, FSN and HEL sites",
+      "startedAt": "2026-12-15T07:00:00.000Z",
+      "endedAt": null,
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "Object Storage"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "hetzner-status:df97b17f-3f47-44ab-8534-62f0fa4ee5b2"
+      ],
+      "sourceUpdatedAt": "2026-12-08T16:17:53.000Z"
+    },
+    {
       "id": "hetzner-status:e6d41459-0475-4de3-9ddc-4b970f82d882",
       "sourceId": "hetzner-status",
       "class": "UNKNOWN",
@@ -2603,6 +2691,28 @@
         "hetzner-status:fdbbfa7c-a34e-424e-b80c-69f1e9790c35"
       ],
       "sourceUpdatedAt": "2026-10-14T06:26:58.000Z"
+    },
+    {
+      "id": "hetzner-status:fe7fd1d9-6c90-453b-ada1-9c1c15adba32",
+      "sourceId": "hetzner-status",
+      "class": "UNKNOWN",
+      "classProvenance": "UNKNOWN",
+      "status": "PLANNED",
+      "title": "Robot routine maintenance work",
+      "startedAt": "2026-12-09T20:00:00.000Z",
+      "endedAt": "2026-12-09T20:30:00.000Z",
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "Robot"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "hetzner-status:fe7fd1d9-6c90-453b-ada1-9c1c15adba32"
+      ],
+      "sourceUpdatedAt": "2026-12-09T09:42:17.000Z"
     },
     {
       "id": "hetzner-status:ffb9fe44-b56a-4240-9ec5-eb3b1be07f54",
@@ -23156,6 +23266,14 @@
       "provenance": "CONFIRMED"
     },
     {
+      "id": "hetzner-status:1e31c092-1fdb-4059-9efa-61f53e3aa503",
+      "sourceId": "hetzner-status",
+      "url": "https://status.hetzner.com/incident/1e31c092-1fdb-4059-9efa-61f53e3aa503",
+      "observedAt": "2026-12-09T13:53:12.000Z",
+      "scope": "Hetzner status: Object Storage",
+      "provenance": "CONFIRMED"
+    },
+    {
       "id": "hetzner-status:1f95308c-1331-4442-adf5-c5932ca5e642",
       "sourceId": "hetzner-status",
       "url": "https://status.hetzner.com/incident/1f95308c-1331-4442-adf5-c5932ca5e642",
@@ -23300,6 +23418,14 @@
       "provenance": "CONFIRMED"
     },
     {
+      "id": "hetzner-status:3f7d367c-6ccc-4e47-8f2b-a3316a667679",
+      "sourceId": "hetzner-status",
+      "url": "https://status.hetzner.com/incident/3f7d367c-6ccc-4e47-8f2b-a3316a667679",
+      "observedAt": "2026-12-09T08:41:55.000Z",
+      "scope": "Hetzner status: Managed",
+      "provenance": "CONFIRMED"
+    },
+    {
       "id": "hetzner-status:401659d4-21ad-4ffe-9ea3-e58e6a128518",
       "sourceId": "hetzner-status",
       "url": "https://status.hetzner.com/incident/401659d4-21ad-4ffe-9ea3-e58e6a128518",
@@ -23369,6 +23495,14 @@
       "url": "https://status.hetzner.com/incident/5538b885-8fe5-42ad-98f7-7f788a8af426",
       "observedAt": "2026-11-23T11:19:10.000Z",
       "scope": "Hetzner status: Object Storage",
+      "provenance": "CONFIRMED"
+    },
+    {
+      "id": "hetzner-status:5741c508-37e5-4a7f-9f06-290607bf0e54",
+      "sourceId": "hetzner-status",
+      "url": "https://status.hetzner.com/incident/5741c508-37e5-4a7f-9f06-290607bf0e54",
+      "observedAt": "2026-12-09T09:41:43.000Z",
+      "scope": "Hetzner status: Accounts",
       "provenance": "CONFIRMED"
     },
     {
@@ -23852,6 +23986,14 @@
       "provenance": "CONFIRMED"
     },
     {
+      "id": "hetzner-status:df97b17f-3f47-44ab-8534-62f0fa4ee5b2",
+      "sourceId": "hetzner-status",
+      "url": "https://status.hetzner.com/incident/df97b17f-3f47-44ab-8534-62f0fa4ee5b2",
+      "observedAt": "2026-12-08T16:17:53.000Z",
+      "scope": "Hetzner status: Object Storage",
+      "provenance": "CONFIRMED"
+    },
+    {
       "id": "hetzner-status:e6d41459-0475-4de3-9ddc-4b970f82d882",
       "sourceId": "hetzner-status",
       "url": "https://status.hetzner.com/incident/e6d41459-0475-4de3-9ddc-4b970f82d882",
@@ -23937,6 +24079,14 @@
       "url": "https://status.hetzner.com/incident/fdbbfa7c-a34e-424e-b80c-69f1e9790c35",
       "observedAt": "2026-10-14T06:26:58.000Z",
       "scope": "Hetzner status: HEL1-DC2",
+      "provenance": "CONFIRMED"
+    },
+    {
+      "id": "hetzner-status:fe7fd1d9-6c90-453b-ada1-9c1c15adba32",
+      "sourceId": "hetzner-status",
+      "url": "https://status.hetzner.com/incident/fe7fd1d9-6c90-453b-ada1-9c1c15adba32",
+      "observedAt": "2026-12-09T09:42:17.000Z",
+      "scope": "Hetzner status: Robot",
       "provenance": "CONFIRMED"
     },
     {
@@ -28150,7 +28300,7 @@
   ],
   "sourceState": {
     "selectel-status": {
-      "lastAttemptAt": "2026-12-08T14:30:55.613Z",
+      "lastAttemptAt": "2026-12-09T16:49:57.246Z",
       "lastSuccessAt": "2026-12-07T13:33:24.667Z",
       "error": "invalid event dates",
       "nextCursor": null,
@@ -28160,23 +28310,23 @@
       "observedEnd": "2026-12-04T20:00:00.000Z"
     },
     "hetzner-status": {
-      "lastAttemptAt": "2026-12-08T14:30:55.613Z",
-      "lastSuccessAt": "2026-12-08T14:30:55.613Z",
+      "lastAttemptAt": "2026-12-09T16:49:57.246Z",
+      "lastSuccessAt": "2026-12-09T16:49:57.246Z",
       "error": null,
       "nextCursor": null,
       "backfillComplete": false,
       "expectedFrequency": "daily",
       "refreshCursor": null,
-      "observedEnd": "2026-12-07T08:00:18.000Z"
+      "observedEnd": "2026-12-09T13:53:12.000Z"
     },
     "digitalocean-status": {
-      "lastAttemptAt": "2026-12-08T14:30:55.613Z",
-      "lastSuccessAt": "2026-12-08T14:30:55.613Z",
+      "lastAttemptAt": "2026-12-09T16:49:57.246Z",
+      "lastSuccessAt": "2026-12-09T16:49:57.246Z",
       "error": "Official incident detail unavailable: 4v4m8rywbtx2; Official incident detail unavailable: d60xpcw15jqc; Official incident detail unavailable: df2vx9wzqfdz; Official incident detail unavailable: mw0kv1pvk6hm; Official incident detail unavailable: tdz57gsr1j90",
       "nextCursor": null,
       "backfillComplete": true,
       "expectedFrequency": "daily",
-      "refreshCursor": "3",
+      "refreshCursor": "2",
       "historyMarkers": {
         "y3kn2w2qf5s4": "8fb3407c0446fe5034e1336060fe5d9f7ea49d19df9da4cce8cc53e56934ef27",
         "2wql4f4sb13r": "270675dd7de54c0a26509cbc394fa8dc5501668e2f1f4894595270cc8f114076",
@@ -28189,7 +28339,7 @@
         "7jwkcbg34qsp": "36a64f9317cce602c3a61cbbcef92a40174ee76618ce4da1cc4d3cbad6692ea0",
         "3lq0zklcll0k": "ccc02a3dc509395e5a955e50d9ef44e14bc4be90e433feaa8e50c20b8d972d1f"
       },
-      "observedEnd": "2026-12-08T14:30:55.613Z",
+      "observedEnd": "2026-12-09T16:49:57.246Z",
       "unavailableDetails": [
         "4v4m8rywbtx2",
         "d60xpcw15jqc",
@@ -28199,13 +28349,13 @@
       ]
     },
     "ovhcloud-status": {
-      "lastAttemptAt": "2026-12-08T14:30:55.613Z",
-      "lastSuccessAt": "2026-12-08T14:30:55.613Z",
+      "lastAttemptAt": "2026-12-09T16:49:57.246Z",
+      "lastSuccessAt": "2026-12-09T16:49:57.246Z",
       "error": "Official incident detail unavailable: 81m8s8bwnpcs; Official incident detail unavailable: 8y80j6w970h5; Official incident detail unavailable: k4p0k8t330vf; Official incident detail unavailable: mxwv4kcwmw72",
       "nextCursor": null,
       "backfillComplete": true,
       "expectedFrequency": "daily",
-      "refreshCursor": "3",
+      "refreshCursor": "2",
       "historyMarkers": {
         "0yls4rmkpcmq": "5c1159b2d43abbf09488d4dd05d252d24f9815f668dafc6228032ef1e06085dd",
         "33cwgb7hg5j8": "67c48698dd4f85e5f7399373f98639fe2cfb2ace2a590450a0a48666dc62394f",
@@ -28284,7 +28434,7 @@
         "xrjy3gdsbxx3": "ef339544d2a2cf2b4ea58c026714ea308662dfc0002cb6e9afbc580e67d0e4cb",
         "9w0m85v7mtcq": "6b1a7eebadf9ace534304a194d06d387e82af2497cc8f168768f3b34227b117f"
       },
-      "observedEnd": "2026-12-08T14:30:55.613Z",
+      "observedEnd": "2026-12-09T16:49:57.246Z",
       "unavailableDetails": [
         "81m8s8bwnpcs",
         "8y80j6w970h5",
@@ -28334,9 +28484,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "hetzner-status",
       "class": "A",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": "2026-06-12T09:26:02.000Z",
-      "observedEnd": "2026-12-07T08:00:18.000Z",
+      "observedEnd": "2026-12-09T13:53:12.000Z",
       "gaps": [
         "Atom feed has no confirmed historical pagination; earlier incidents may be missing",
         "Provider reports do not establish all incidents or coverage of a specific VPS"
@@ -28347,9 +28497,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "hetzner-status",
       "class": "B",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": "2026-06-12T09:26:02.000Z",
-      "observedEnd": "2026-12-07T08:00:18.000Z",
+      "observedEnd": "2026-12-09T13:53:12.000Z",
       "gaps": [
         "Atom feed has no confirmed historical pagination; earlier incidents may be missing",
         "Provider reports do not establish all incidents or coverage of a specific VPS"
@@ -28360,7 +28510,7 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "hetzner-status",
       "class": "C",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": null,
       "observedEnd": null,
       "gaps": [
@@ -28372,9 +28522,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "digitalocean-status",
       "class": "A",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": "2026-04-10T20:32:35.016Z",
-      "observedEnd": "2026-12-08T14:30:55.613Z",
+      "observedEnd": "2026-12-09T16:49:57.246Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 4v4m8rywbtx2",
@@ -28389,9 +28539,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "digitalocean-status",
       "class": "B",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": null,
-      "observedEnd": "2026-12-08T14:30:55.613Z",
+      "observedEnd": "2026-12-09T16:49:57.246Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 4v4m8rywbtx2",
@@ -28406,7 +28556,7 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "digitalocean-status",
       "class": "C",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": null,
       "observedEnd": null,
       "gaps": [
@@ -28418,9 +28568,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "ovhcloud-status",
       "class": "A",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": "2026-03-30T08:53:41.008Z",
-      "observedEnd": "2026-12-08T14:30:55.613Z",
+      "observedEnd": "2026-12-09T16:49:57.246Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 81m8s8bwnpcs",
@@ -28434,9 +28584,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "ovhcloud-status",
       "class": "B",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": "2026-05-19T18:06:18.290Z",
-      "observedEnd": "2026-12-08T14:30:55.613Z",
+      "observedEnd": "2026-12-09T16:49:57.246Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 81m8s8bwnpcs",
@@ -28450,7 +28600,7 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "ovhcloud-status",
       "class": "C",
-      "requestedStart": "2026-06-08T14:30:55.613Z",
+      "requestedStart": "2026-06-09T16:49:57.246Z",
       "observedStart": null,
       "observedEnd": null,
       "gaps": [
@@ -39523,6 +39673,66 @@
       "sourceId": "hetzner-status",
       "id": "hetzner-status:1191747f-9db3-401b-959d-5420c4630a56",
       "change": "UPDATED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:df97b17f-3f47-44ab-8534-62f0fa4ee5b2",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:3f7d367c-6ccc-4e47-8f2b-a3316a667679",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:5741c508-37e5-4a7f-9f06-290607bf0e54",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:fe7fd1d9-6c90-453b-ada1-9c1c15adba32",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:1e31c092-1fdb-4059-9efa-61f53e3aa503",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:df97b17f-3f47-44ab-8534-62f0fa4ee5b2",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:3f7d367c-6ccc-4e47-8f2b-a3316a667679",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:5741c508-37e5-4a7f-9f06-290607bf0e54",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:fe7fd1d9-6c90-453b-ada1-9c1c15adba32",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-09T16:49:57.246Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:1e31c092-1fdb-4059-9efa-61f53e3aa503",
+      "change": "ADDED"
     }
   ]
 }
