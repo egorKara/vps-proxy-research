@@ -2275,6 +2275,28 @@
       "sourceUpdatedAt": "2026-12-03T08:11:40.000Z"
     },
     {
+      "id": "hetzner-status:c8352715-9ef2-44ed-b75a-ea958fd02973",
+      "sourceId": "hetzner-status",
+      "class": "A",
+      "classProvenance": "INFERRED",
+      "status": "PLANNED",
+      "title": "Maintenance emergency power system in FSN1-DC8",
+      "startedAt": "2026-12-15T11:00:00.000Z",
+      "endedAt": "2026-12-16T15:00:00.000Z",
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "FSN1-DC8"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "hetzner-status:c8352715-9ef2-44ed-b75a-ea958fd02973"
+      ],
+      "sourceUpdatedAt": "2026-12-15T10:43:44.000Z"
+    },
+    {
       "id": "hetzner-status:c846961f-000c-4209-89bc-43a8b8a36876",
       "sourceId": "hetzner-status",
       "class": "UNKNOWN",
@@ -3091,6 +3113,28 @@
         "ovhcloud-status:50pjmdmnm3ks"
       ],
       "sourceUpdatedAt": "2026-04-13T12:10:35.886Z"
+    },
+    {
+      "id": "ovhcloud-status:5b5sv2lyrh24",
+      "sourceId": "ovhcloud-status",
+      "class": "A",
+      "classProvenance": "INFERRED",
+      "status": "RESOLVED",
+      "title": "[UK2][Virtual Private Servers] - Rack ERI0102G01C incident notification",
+      "startedAt": "2026-12-15T11:12:20.910Z",
+      "endedAt": "2026-12-15T11:12:21.005Z",
+      "affected": [
+        {
+          "type": "SERVICE",
+          "value": "UK2"
+        }
+      ],
+      "cause": null,
+      "causeProvenance": "UNKNOWN",
+      "evidenceIds": [
+        "ovhcloud-status:5b5sv2lyrh24"
+      ],
+      "sourceUpdatedAt": "2026-12-15T11:12:21.021Z"
     },
     {
       "id": "ovhcloud-status:66vnjt8j1z6l",
@@ -24062,6 +24106,14 @@
       "provenance": "CONFIRMED"
     },
     {
+      "id": "hetzner-status:c8352715-9ef2-44ed-b75a-ea958fd02973",
+      "sourceId": "hetzner-status",
+      "url": "https://status.hetzner.com/incident/c8352715-9ef2-44ed-b75a-ea958fd02973",
+      "observedAt": "2026-12-15T10:43:44.000Z",
+      "scope": "Hetzner status: FSN1-DC8",
+      "provenance": "CONFIRMED"
+    },
+    {
       "id": "hetzner-status:c846961f-000c-4209-89bc-43a8b8a36876",
       "sourceId": "hetzner-status",
       "url": "https://status.hetzner.com/incident/c846961f-000c-4209-89bc-43a8b8a36876",
@@ -24355,6 +24407,14 @@
       "url": "https://bare-metal-servers.status-ovhcloud.com/incidents/50pjmdmnm3ks",
       "observedAt": "2026-04-13T12:10:35.886Z",
       "scope": "OVHcloud Bare Metal Cloud platform status; VPS titles only, no proof of effect on a future German VM or LIM; provider incident; affected components: LIM",
+      "provenance": "CONFIRMED"
+    },
+    {
+      "id": "ovhcloud-status:5b5sv2lyrh24",
+      "sourceId": "ovhcloud-status",
+      "url": "https://bare-metal-servers.status-ovhcloud.com/incidents/5b5sv2lyrh24",
+      "observedAt": "2026-12-15T11:12:21.021Z",
+      "scope": "OVHcloud Bare Metal Cloud platform status; VPS titles only, no proof of effect on a future German VM or LIM; provider incident; affected components: UK2",
       "provenance": "CONFIRMED"
     },
     {
@@ -28480,7 +28540,7 @@
   ],
   "sourceState": {
     "selectel-status": {
-      "lastAttemptAt": "2026-12-14T19:23:57.934Z",
+      "lastAttemptAt": "2026-12-15T23:13:09.718Z",
       "lastSuccessAt": "2026-12-07T13:33:24.667Z",
       "error": "invalid event dates",
       "nextCursor": null,
@@ -28490,23 +28550,23 @@
       "observedEnd": "2026-12-04T20:00:00.000Z"
     },
     "hetzner-status": {
-      "lastAttemptAt": "2026-12-14T19:23:57.934Z",
-      "lastSuccessAt": "2026-12-14T19:23:57.934Z",
+      "lastAttemptAt": "2026-12-15T23:13:09.718Z",
+      "lastSuccessAt": "2026-12-15T23:13:09.718Z",
       "error": null,
       "nextCursor": null,
       "backfillComplete": false,
       "expectedFrequency": "daily",
       "refreshCursor": null,
-      "observedEnd": "2026-12-14T13:23:19.000Z"
+      "observedEnd": "2026-12-15T10:43:44.000Z"
     },
     "digitalocean-status": {
-      "lastAttemptAt": "2026-12-14T19:23:57.934Z",
-      "lastSuccessAt": "2026-12-14T19:23:57.934Z",
+      "lastAttemptAt": "2026-12-15T23:13:09.718Z",
+      "lastSuccessAt": "2026-12-15T23:13:09.718Z",
       "error": "Official incident detail unavailable: 4v4m8rywbtx2; Official incident detail unavailable: d60xpcw15jqc; Official incident detail unavailable: df2vx9wzqfdz; Official incident detail unavailable: mw0kv1pvk6hm; Official incident detail unavailable: tdz57gsr1j90",
       "nextCursor": null,
       "backfillComplete": true,
       "expectedFrequency": "daily",
-      "refreshCursor": "3",
+      "refreshCursor": "2",
       "historyMarkers": {
         "y3kn2w2qf5s4": "8fb3407c0446fe5034e1336060fe5d9f7ea49d19df9da4cce8cc53e56934ef27",
         "2wql4f4sb13r": "270675dd7de54c0a26509cbc394fa8dc5501668e2f1f4894595270cc8f114076",
@@ -28519,7 +28579,7 @@
         "7jwkcbg34qsp": "36a64f9317cce602c3a61cbbcef92a40174ee76618ce4da1cc4d3cbad6692ea0",
         "3lq0zklcll0k": "ccc02a3dc509395e5a955e50d9ef44e14bc4be90e433feaa8e50c20b8d972d1f"
       },
-      "observedEnd": "2026-12-14T19:23:57.934Z",
+      "observedEnd": "2026-12-15T23:13:09.718Z",
       "unavailableDetails": [
         "4v4m8rywbtx2",
         "d60xpcw15jqc",
@@ -28529,13 +28589,13 @@
       ]
     },
     "ovhcloud-status": {
-      "lastAttemptAt": "2026-12-14T19:23:57.934Z",
-      "lastSuccessAt": "2026-12-14T19:23:57.934Z",
+      "lastAttemptAt": "2026-12-15T23:13:09.718Z",
+      "lastSuccessAt": "2026-12-15T23:13:09.718Z",
       "error": "Official incident detail unavailable: 81m8s8bwnpcs; Official incident detail unavailable: 8y80j6w970h5; Official incident detail unavailable: k4p0k8t330vf; Official incident detail unavailable: mxwv4kcwmw72",
       "nextCursor": null,
       "backfillComplete": true,
       "expectedFrequency": "daily",
-      "refreshCursor": "3",
+      "refreshCursor": "2",
       "historyMarkers": {
         "0yls4rmkpcmq": "5c1159b2d43abbf09488d4dd05d252d24f9815f668dafc6228032ef1e06085dd",
         "33cwgb7hg5j8": "67c48698dd4f85e5f7399373f98639fe2cfb2ace2a590450a0a48666dc62394f",
@@ -28612,9 +28672,10 @@
         "xxhpg0rt8c6b": "5e726b7b2ec6a4ba8755b392a16ccd3fbede107527d8a50b0bf4a951525ccc52",
         "k9s7xgc6hxjr": "cbd07d264a05b7777b7c8a580975e21ac45ac310208d03c435bd6eec8de73fe0",
         "xrjy3gdsbxx3": "ef339544d2a2cf2b4ea58c026714ea308662dfc0002cb6e9afbc580e67d0e4cb",
-        "9w0m85v7mtcq": "6b1a7eebadf9ace534304a194d06d387e82af2497cc8f168768f3b34227b117f"
+        "9w0m85v7mtcq": "6b1a7eebadf9ace534304a194d06d387e82af2497cc8f168768f3b34227b117f",
+        "5b5sv2lyrh24": "0a30c386d531bf91348de5b095d0b16c04771d19ccf99d73ce674d746cb76f85"
       },
-      "observedEnd": "2026-12-14T19:23:57.934Z",
+      "observedEnd": "2026-12-15T23:13:09.718Z",
       "unavailableDetails": [
         "81m8s8bwnpcs",
         "8y80j6w970h5",
@@ -28664,9 +28725,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "hetzner-status",
       "class": "A",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": "2026-06-12T09:26:02.000Z",
-      "observedEnd": "2026-12-14T13:23:19.000Z",
+      "observedEnd": "2026-12-15T10:43:44.000Z",
       "gaps": [
         "Atom feed has no confirmed historical pagination; earlier incidents may be missing",
         "Provider reports do not establish all incidents or coverage of a specific VPS"
@@ -28677,9 +28738,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "hetzner-status",
       "class": "B",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": "2026-06-12T09:26:02.000Z",
-      "observedEnd": "2026-12-14T13:23:19.000Z",
+      "observedEnd": "2026-12-15T10:43:44.000Z",
       "gaps": [
         "Atom feed has no confirmed historical pagination; earlier incidents may be missing",
         "Provider reports do not establish all incidents or coverage of a specific VPS"
@@ -28690,7 +28751,7 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "hetzner-status",
       "class": "C",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": null,
       "observedEnd": null,
       "gaps": [
@@ -28702,9 +28763,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "digitalocean-status",
       "class": "A",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": "2026-04-10T20:32:35.016Z",
-      "observedEnd": "2026-12-14T19:23:57.934Z",
+      "observedEnd": "2026-12-15T23:13:09.718Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 4v4m8rywbtx2",
@@ -28719,9 +28780,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "digitalocean-status",
       "class": "B",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": null,
-      "observedEnd": "2026-12-14T19:23:57.934Z",
+      "observedEnd": "2026-12-15T23:13:09.718Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 4v4m8rywbtx2",
@@ -28736,7 +28797,7 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "digitalocean-status",
       "class": "C",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": null,
       "observedEnd": null,
       "gaps": [
@@ -28748,9 +28809,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "ovhcloud-status",
       "class": "A",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": "2026-03-30T08:53:41.008Z",
-      "observedEnd": "2026-12-14T19:23:57.934Z",
+      "observedEnd": "2026-12-15T23:13:09.718Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 81m8s8bwnpcs",
@@ -28764,9 +28825,9 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "ovhcloud-status",
       "class": "B",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": "2026-05-19T18:06:18.290Z",
-      "observedEnd": "2026-12-14T19:23:57.934Z",
+      "observedEnd": "2026-12-15T23:13:09.718Z",
       "gaps": [
         "Provider status history does not prove effects on a particular VPS or full service availability",
         "Official incident detail unavailable: 81m8s8bwnpcs",
@@ -28780,7 +28841,7 @@
       "profileId": "home-spb-rtk-fra-v1",
       "sourceId": "ovhcloud-status",
       "class": "C",
-      "requestedStart": "2026-06-14T19:23:57.934Z",
+      "requestedStart": "2026-06-15T23:13:09.718Z",
       "observedStart": null,
       "observedEnd": null,
       "gaps": [
@@ -39984,6 +40045,30 @@
       "at": "2026-12-14T19:23:57.934Z",
       "sourceId": "hetzner-status",
       "id": "hetzner-status:22ea8c3f-9d7b-42db-b88a-a94f518f30f4",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-15T23:13:09.718Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:c8352715-9ef2-44ed-b75a-ea958fd02973",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-15T23:13:09.718Z",
+      "sourceId": "hetzner-status",
+      "id": "hetzner-status:c8352715-9ef2-44ed-b75a-ea958fd02973",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-15T23:13:09.718Z",
+      "sourceId": "ovhcloud-status",
+      "id": "ovhcloud-status:5b5sv2lyrh24",
+      "change": "ADDED"
+    },
+    {
+      "at": "2026-12-15T23:13:09.718Z",
+      "sourceId": "ovhcloud-status",
+      "id": "ovhcloud-status:5b5sv2lyrh24",
       "change": "ADDED"
     }
   ]
